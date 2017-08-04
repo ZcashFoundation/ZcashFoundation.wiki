@@ -13,7 +13,7 @@ Community Support
 
 Development
 -----------
-- Shielded transfer over any secure channel without z-address (https://github.com/zcash/zcash/issues/2432) --- sending ZEC by email or WhatsApp)
+- Shielded transfer over any secure channel without z-address (https://github.com/zcash/zcash/issues/2432) — sending ZEC by email or WhatsApp)
 - Cross-branch double-spend detector (https://github.com/zcash/zcash/issues/2275)
 
 Ongoing Services
