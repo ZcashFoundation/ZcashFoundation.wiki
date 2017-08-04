@@ -21,6 +21,7 @@ Ongoing Services
 Many services are currently run by companies or individuals in the community. The Zcash Foundation should probably find a way to support these...
 - Xyzcash runs several Tor hidden services that offer connectivity to the hidden service community. So far these are supported by community donations (not including the Foundation). https://forum.z.cash/t/zcash-on-tor-a-community-funded-proposal/14651
 - MineZcash operates the community rocket chat chat.zcashcommunity.com
+- @radix42 operates the block explorer at https://insight.mercerweiss.com and mirrors the proving key
 - The Zcash Company operates forum.z.cash
 
 Communication
