@@ -1,6 +1,6 @@
 Ideas for Project Grants
 ========================
-This page is for listing and discussing ideas for projects that could be supported by the Grant Proposal [#2](https://github.com/ZcashFoundation/ZcashFoundation/issues/2)
+This page is for listing and discussing ideas for projects that could be supported by the Grant Proposal [#2](https://github.com/ZcashFoundation/ZcashFoundation/issues/2). Everyone is welcome to add new ideas, or to use these ideas in their own projects and grant proposals.
 
 Other places where such ideas may be collected:
 - the [Zcash issue tracker](https://github.com/zcash/zcash/issues) and the [Zcash Foundation issue tracker](https://github.com/ZcashFoundation/ZcashFoundation/issues)
@@ -13,7 +13,8 @@ Community Support
 
 Development
 -----------
-- Shielded transfer over any secure channel without z-address [zcash/zcash#2432](https://github.com/zcash/zcash/issues/2432)
+- Shielded transfer over any secure channel without z-address (https://github.com/zcash/zcash/issues/2432) --- sending ZEC by email or WhatsApp)
+- Cross-branch double-spend detector (https://github.com/zcash/zcash/issues/2275)
 
 Ongoing Services
 ----------------
@@ -22,4 +23,6 @@ Many services are currently run by companies or individuals in the community. Th
 - MineZcash operates the community rocket chat chat.zcashcommunity.com
 - The Zcash Company operates forum.z.cash
 
-....
+Communication
+----------------
+* Translation to new languages
