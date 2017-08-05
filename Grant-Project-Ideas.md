@@ -8,7 +8,7 @@ Other places where such ideas may be collected:
 - the [Zcash forum](https://forum.z.cash/)
 - the [Zcash Community Chat](https://chat.zcashcommunity.com/)
 
-Community Support
+Science and research
 -----------------
 - Scholarship Program https://github.com/ZcashFoundation/ZcashFoundation/issues/3
 
@@ -17,7 +17,7 @@ Development
 - Shielded transfer over any secure channel without z-address (https://github.com/zcash/zcash/issues/2432) — sending ZEC by email or WhatsApp
 - Network anomaly detectors: cross-branch double-spend detector (https://github.com/zcash/zcash/issues/2275) and public chain-fork detector (https://github.com/zcash/zcash/issues/2536)
 
-Ongoing Services
+Ongoing services
 ----------------
 Many services are currently run by companies or individuals in the community. The Zcash Foundation could support these.
 - Xyzcash runs several Tor hidden services that offer connectivity to the hidden service community. So far these are supported by community donations (not including the Foundation). https://forum.z.cash/t/zcash-on-tor-a-community-funded-proposal/14651
@@ -25,6 +25,6 @@ Many services are currently run by companies or individuals in the community. Th
 - @radix42 operates the block explorer at https://insight.mercerweiss.com and mirrors the proving key
 - The Zcash Company operates forum.z.cash
 
-Communication
+Education and outreach
 ----------------
 * Translation to new languages
