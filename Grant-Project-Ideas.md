@@ -1,6 +1,7 @@
 Ideas for Project Grants
 ========================
-This page is for listing and discussing ideas for projects that could be supported by the Grant Proposal [#2](https://github.com/ZcashFoundation/ZcashFoundation/issues/2). Everyone is welcome to add new ideas, or to use these ideas in their own projects and grant proposals.
+This page is for listing and discussing ideas for projects that could be supported by the Zcash Foundation's upcoming 
+[grant program](https://github.com/ZcashFoundation/ZcashFoundation/issues/2). Everyone is welcome to add new ideas, or to use these ideas in their own projects and grant proposals.
 
 Other places where such ideas may be collected:
 - the [Zcash issue tracker](https://github.com/zcash/zcash/issues) and the [Zcash Foundation issue tracker](https://github.com/ZcashFoundation/ZcashFoundation/issues)
