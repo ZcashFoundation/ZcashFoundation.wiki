@@ -21,7 +21,8 @@ Development
     - timestamp observatory (https://github.com/zcash/zcash/issues/1924)
     - cross-branch double-spend detector (https://github.com/zcash/zcash/issues/2275)
     - internal chain fork detector (https://github.com/zcash/zcash/issues/1925)
-- Physical storage (e.g., paper wallets or lightweight hardware) for z-addresses. (Spending from such storage would be by importing the key to a full wallet, or via https://github.com/zcash/zcash/issues/1113)
+- Physical storage (e.g., paper wallets or lightweight hardware) for z-addresses.<br>
+  (Spending from such storage would be by importing the key to a full wallet, or via https://github.com/zcash/zcash/issues/1113)
 
 Ongoing services
 ----------------
