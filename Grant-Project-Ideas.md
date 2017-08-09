@@ -15,7 +15,12 @@ Science and research
 Development
 -----------
 - Shielded transfer over any secure channel without z-address (https://github.com/zcash/zcash/issues/2432) — sending ZEC by email or WhatsApp
-- Network anomaly detectors: cross-branch double-spend detector (https://github.com/zcash/zcash/issues/2275) and public chain-fork detector (https://github.com/zcash/zcash/issues/2536)
+- Network monitoring and anomaly detection:
+    - public chain-fork detector (https://github.com/zcash/zcash/issues/2536)
+    - block observatory (https://github.com/zcash/zcash/issues/1922)
+    - timestamp observatory (https://github.com/zcash/zcash/issues/1924)
+    - cross-branch double-spend detector (https://github.com/zcash/zcash/issues/2275)
+    - internal chain fork detector (https://github.com/zcash/zcash/issues/1925)
 
 Ongoing services
 ----------------
@@ -24,7 +29,7 @@ Many services are currently run by companies or individuals in the community. Th
 - MineZcash operates the community rocket chat chat.zcashcommunity.com
 - @radix42 operates the block explorer at https://insight.mercerweiss.com
 - The Zcash Company operates forum.z.cash
-- Proving key distribution: additional mirrors are needed (@radix42 runs one), as well improved reliability and speed of downloading proving keys (https://github.com/zcash/zcash/issues/1296)
+- Proving key distribution: mirrors are needed (@radix42 runs one), as well improved reliability and speed of downloading proving keys (https://github.com/zcash/zcash/issues/1296)
 
 Education and outreach
 ----------------
