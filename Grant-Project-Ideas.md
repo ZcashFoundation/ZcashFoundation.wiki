@@ -36,3 +36,5 @@ Many services are currently run by companies or individuals in the community. Th
 Education and outreach
 ----------------
 * Translation to new languages
+* Zcash social meetups
+* Zcash hackathons and/or workshops
