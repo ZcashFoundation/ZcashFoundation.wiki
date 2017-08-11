@@ -29,6 +29,12 @@ Development
 - Securing nodes in the next parameter generation ceremony (see https://z.cash/technology/paramgen.html for the previous one, and https://github.com/zcash/zcash/issues/2247 for upcoming improvements):
     - Design+implementation of secure compute nodes (software, hardware, operating procedures)
     - Adding SGX-based compute nodes
+- Implementation Robustness:
+    - Alternative Implementations (any of the steps along this route would be valuable):
+        1. Create a "transparent-transaction-only partially-validating node" a Bitcoin "alt implementation" like bcoin, btcd, bitcore. This would result in a node that validates all transparent portions of transactions, but *assumes* all shielded transfers are correct. For this step, no wallet support is needed.
+        2. Create the "transparent-only partially validating node" as above, with wallet support.
+        3. Plug in libsnark or https://github.com/plutomonkey/zcash-sprout-verifier to the above to make a fully validating node.
+        4. Plug in proving to the above so that the fully validating node would then have a fully compliant wallet.
 
 Ongoing services
 ----------------
