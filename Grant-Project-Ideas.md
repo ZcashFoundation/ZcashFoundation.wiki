@@ -33,6 +33,9 @@ Development
     - As above, plus with wallet support.
     - Combine the above with libsnark or https://github.com/plutomonkey/zcash-sprout-verifier, to make a fully validating node.
     - Add proving to the above, to get a fully-validating node with full wallet functionality
+- Payment Offloading Support:
+   - Adapt an existing open source javascript wallet to be a "Payment Offloading" client which works with a proof-of-concept server. This protocol is in flux, but there is already a working demo and a javascript client library. See [Zcash #1113](https://github.com/zcash/zcash/issues/1113) or ask @str4d for details.
+
 
 Ongoing services
 ----------------
