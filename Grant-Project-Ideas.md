@@ -21,20 +21,18 @@ Development
     - timestamp observatory (https://github.com/zcash/zcash/issues/1924)
     - cross-branch double-spend detector (https://github.com/zcash/zcash/issues/2275)
     - internal chain fork detector (https://github.com/zcash/zcash/issues/1925)
-- Key Management Tool Support:
+- Key-management tools:
     - Physical storage (e.g., paper wallets or lightweight hardware) for z-addresses.<br>
       (Spending from such storage would be by importing the key to a full wallet, or via https://github.com/zcash/zcash/issues/1113)
-    - Modify https://iancoleman.github.io/bip39/ to generate Zcash t-addrs.
-    - Modify https://iancoleman.github.io/bip39/ to generate Zcash z-addrs.
+    - Web tool for converting BIP39 mnemonic codes (e.g., based on https://iancoleman.github.io/bip39/) for Zcash t-addrs and/or z-addrs
 - Securing nodes in the next parameter generation ceremony (see https://z.cash/technology/paramgen.html for the previous one, and https://github.com/zcash/zcash/issues/2247 for upcoming improvements):
     - Design+implementation of secure compute nodes (software, hardware, operating procedures)
     - Adding SGX-based compute nodes
-- Implementation Robustness:
-    - Alternative Implementations (any of the steps along this route would be valuable):
-        1. Create a "transparent-transaction-only partially-validating node" a Bitcoin "alt implementation" like bcoin, btcd, bitcore. This would result in a node that validates all transparent portions of transactions, but *assumes* all shielded transfers are correct. For this step, no wallet support is needed.
-        2. Create the "transparent-only partially validating node" as above, with wallet support.
-        3. Plug in libsnark or https://github.com/plutomonkey/zcash-sprout-verifier to the above to make a fully validating node.
-        4. Plug in proving to the above so that the fully validating node would then have a fully compliant wallet.
+- Alternative Implementations (for implementation robustness). Any of the steps along this route would be valuable.
+    - Create a "transparent-transaction-only partially-validating node" based on a Bitcoin "alt implementation" like bcoin, btcd, bitcore. This would result in a node that validates all transparent portions of transactions, but *assumes* all shielded transfers are correct. For this step, no wallet support is needed.
+    - As above, plus with wallet support.
+    - Combine the above with libsnark or https://github.com/plutomonkey/zcash-sprout-verifier, to make a fully validating node.
+    - Add proving to the above, to get a fully-validating node with full wallet functionality
 
 Ongoing services
 ----------------
