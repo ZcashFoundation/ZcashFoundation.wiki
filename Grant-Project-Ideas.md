@@ -33,8 +33,8 @@ Development
     - As above, plus with wallet support.
     - Combine the above with libsnark or https://github.com/plutomonkey/zcash-sprout-verifier, to make a fully validating node.
     - Add proving to the above, to get a fully-validating node with full wallet functionality
-- Payment Offloading Support:
-   - Adapt an existing open source javascript wallet to be a "Payment Offloading" client which works with a proof-of-concept server. This protocol is in flux, but there is already a working demo and a javascript client library. See [Zcash #1113](https://github.com/zcash/zcash/issues/1113) or ask @str4d for details.
+- Payment offloading:
+   - Adapt an existing open-source JavaScript wallet to be a "Payment Offloading" client which works with a proof-of-concept server. This protocol is in flux, but there is already a working demo and a javascript client library. See [Zcash #1113](https://github.com/zcash/zcash/issues/1113) or ask @str4d for details.
 
 
 Ongoing services
@@ -54,7 +54,7 @@ Education and outreach
 
 Supporting larger projects
 ----------------
-There are many improvements to Zcash that are already underway (e.g., see the [roadmap](https://z.cash/blog/the-near-future-of-zcash.html) and [Sapling crypto](https://z.cash/blog/cultivating-sapling-new-crypto-foundations.html) blog posts), or are too large for the intended scope of a Grant, or require too many changes in other components to be suitable as a stand-alone project. But it's possible to addresses specific aspects, for example:
+There are many improvements to Zcash that are already underway (e.g., see the [roadmap](https://github.com/zcash/zcash/wiki/Roadmap), [near-future blog post](https://z.cash/blog/the-near-future-of-zcash.html) and [Sapling crypto blog post](https://z.cash/blog/cultivating-sapling-new-crypto-foundations.html)), or are too large for the intended scope of a Grant, or require too many changes in other components to be suitable as a stand-alone project. But it's possible to addresses specific aspects, for example:
 
 * Selective disclosure (https://github.com/zcash/zcash/issues/406)
     - Systematic use-case study, or user-experience study using a mock-up
