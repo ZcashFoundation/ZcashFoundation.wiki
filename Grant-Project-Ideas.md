@@ -25,7 +25,7 @@ Development
   (Spending from such storage would be by importing the key to a full wallet, or via https://github.com/zcash/zcash/issues/1113)
 - Securing nodes in the next parameter generation ceremony (see https://z.cash/technology/paramgen.html for the previous one, and https://github.com/zcash/zcash/issues/2247 for upcoming improvements):
     - Design+implementation of secure compute nodes (software, hardware, operating procedures)
-    - SGX-based compute nodes
+    - Adding SGX-based compute nodes
 
 Ongoing services
 ----------------
