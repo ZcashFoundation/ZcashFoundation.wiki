@@ -23,6 +23,9 @@ Development
     - internal chain fork detector (https://github.com/zcash/zcash/issues/1925)
 - Physical storage (e.g., paper wallets or lightweight hardware) for z-addresses.<br>
   (Spending from such storage would be by importing the key to a full wallet, or via https://github.com/zcash/zcash/issues/1113)
+* Securing nodes in the next parameter generation ceremony (see https://z.cash/technology/paramgen.html for the previous one, and https://github.com/zcash/zcash/issues/2247 for upcoming improvements):
+    - Design+implementation of secure compute nodes (software, hardware, operating procedures)
+    - SGX-based compute nodes
 
 Ongoing services
 ----------------
@@ -38,3 +41,10 @@ Education and outreach
 * Translation to new languages
 * Zcash social meetups
 * Zcash hackathons and/or workshops
+
+Supporting larger projects
+----------------
+There are many improvements to Zcash that are already underway (e.g., see the [roadmap](https://z.cash/blog/the-near-future-of-zcash.html) and [Sapling crypto](https://z.cash/blog/cultivating-sapling-new-crypto-foundations.html) blog posts), or are too large for the intended scope of a Grant, or require too many changes in other components to be suitable as a stand-alone project. But it's possible to addresses specific aspects, for example:
+
+* Selective disclosure (https://github.com/zcash/zcash/issues/406)
+    - Systematic use-case study, or user-experience study using a mock-up
