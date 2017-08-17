@@ -14,6 +14,14 @@ Science and research
 
 Development
 -----------
+- Make a Zcash wallet that automatically donates.
+    - When:
+        - Whenever it sends a transaction, in addition to adding the normal transaction fee for the miner (0.0001 ⓩ), it adds an additional donation (0.0001 ⓩ).
+        - Or, once a month it donates 0.1% of the current balance.
+    - To whom:
+        - To organizations
+        - To the author of the wallet
+        - To a randomly selected Tor node which advertises a z-address in its Tor consensus metadata 
 - Shielded transfer over any secure channel without z-address (https://github.com/zcash/zcash/issues/2432) — sending ZEC by email or WhatsApp
 - Network monitoring and anomaly detection:
     - public chain-fork detector (https://github.com/zcash/zcash/issues/2536)
