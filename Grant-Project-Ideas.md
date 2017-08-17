@@ -33,6 +33,9 @@ Development
     - Physical storage (e.g., paper wallets or lightweight hardware) for z-addresses.<br>
       (Spending from such storage would be by importing the key to a full wallet, or via https://github.com/zcash/zcash/issues/1113)
     - Web tool for converting BIP39 mnemonic codes (e.g., based on https://iancoleman.github.io/bip39/) for Zcash t-addrs and/or z-addrs
+- Mining
+    - Integrate the best CPU miner from https://zcashminers.org/ into zcashd, designed to run continuously in the background solo-mining as a contribution to the decentralized network instead of as a business
+    - Port a good GPU miner to the GPU in a modern high-end smartphone
 - Securing nodes in the next parameter generation ceremony (see https://z.cash/technology/paramgen.html for the previous one, and https://github.com/zcash/zcash/issues/2247 for upcoming improvements):
     - Design+implementation of secure compute nodes (software, hardware, operating procedures)
     - Adding SGX-based compute nodes
