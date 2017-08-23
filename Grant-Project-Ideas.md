@@ -69,6 +69,8 @@ Cryptographic research
 * Security analysis of cryptographic primitives/assumptions that are (or will, or should) be used by Zcash
 * Constructing new cryptographic primitives that can improve the performance or functionality of Zcash (zkSNARKs, SNARK-friendly hash functions and commitment schemes, etc.)
 
+See related ideas in https://github.com/ZcashFoundation/ZcashFoundation/issues/21 (which is about bounty/competition for the first/best analysis, rather than committing in advance to doing an analysis.)
+
 Supporting larger projects
 ----------------
 There are many improvements to Zcash that are already underway (e.g., see the [roadmap](https://github.com/zcash/zcash/wiki/Roadmap), [near-future blog post](https://z.cash/blog/the-near-future-of-zcash.html) and [Sapling crypto blog post](https://z.cash/blog/cultivating-sapling-new-crypto-foundations.html)), or are too large for the intended scope of a Grant, or require too many changes in other components to be suitable as a stand-alone project. But it's possible to addresses specific aspects, for example:
