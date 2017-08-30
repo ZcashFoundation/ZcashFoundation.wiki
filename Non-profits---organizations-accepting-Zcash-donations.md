@@ -4,6 +4,7 @@
 - wikileaks https://shop.wikileaks.org/donate#db8
 - medConfidential https://medconfidential.org/donations/
 - Bitcoin Venezuela https://twitter.com/btcven/status/893595005323018240
+- Courage Foundation (and all of their individual beneficiaries) https://couragefound.org/donate/
 
 
 See: [Nonprofits Working Group](https://github.com/ZcashFoundation/ZcashFoundation/blob/master/WorkingGroups/NonProfits.md)
