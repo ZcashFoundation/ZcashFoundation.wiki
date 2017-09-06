@@ -5,7 +5,7 @@
 - medConfidential https://medconfidential.org/donations/
 - Bitcoin Venezuela https://twitter.com/btcven/status/893595005323018240
 - Courage Foundation (and all of their individual beneficiaries) https://couragefound.org/donate/
-- STEAL THIS SHOW (free biweekly podcast covering P2P culture) https://stealthisshow.com
+- STEAL THIS SHOW (free biweekly podcast covering P2P culture) https://stealthisshow.com/zcash
 
 
 See: [Nonprofits Working Group](https://github.com/ZcashFoundation/ZcashFoundation/blob/master/WorkingGroups/NonProfits.md)
