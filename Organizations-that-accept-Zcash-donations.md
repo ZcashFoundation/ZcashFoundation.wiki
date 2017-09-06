@@ -11,7 +11,7 @@ The following organizations accept donations in Zcash.
 
 Discussion
 ----------
-Some of these are nonprofit organizations, and donations may be tax-deductible. See the organization's pages for information.
+Some of these are nonprofit organizations, and donations may be tax-deductible. See the organization's website for information.
 
 To protect the privacy of donations, review the Zcash [Privacy & Security Recommendations](https://z.cash/support/security/privacy-security-recommendations.html), and in particular send funds from a shielded address.
 
