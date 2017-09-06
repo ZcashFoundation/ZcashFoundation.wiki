@@ -1,0 +1,1 @@
+Moved to [[Organizations that accept Zcash donations]].
