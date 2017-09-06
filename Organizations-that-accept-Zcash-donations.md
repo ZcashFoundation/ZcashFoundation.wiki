@@ -9,4 +9,10 @@ The following organizations accept donations in Zcash.
 - Courage Foundation (and all of their individual beneficiaries) https://couragefound.org/donate/
 - STEAL THIS SHOW (free biweekly podcast covering P2P culture) https://stealthisshow.com/zcash
 
+Discussion
+----------
+Some of these are nonprofit organizations, and donations may be tax-deductible. See the organization's pages for information.
+
+To protect the privacy of donations, review the Zcash [Privacy & Security Recommendations](https://z.cash/support/security/privacy-security-recommendations.html), and in particular send funds from a shielded address.
+
 See: [Nonprofits Working Group](https://github.com/ZcashFoundation/ZcashFoundation/blob/master/WorkingGroups/NonProfits.md)
