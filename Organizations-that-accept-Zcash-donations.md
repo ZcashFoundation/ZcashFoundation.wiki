@@ -1,14 +1,37 @@
 The following organizations accept donations in Zcash.
 
-- Internet Archive https://forum.z.cash/t/internet-archive-accepting-zcash-donations/15986
-- Torservers.net https://www.torservers.net/donate.html#cryptocurrencies
-- riseup.net https://riseup.net/en/donate#zcash
-- wikileaks https://shop.wikileaks.org/donate#db8
-- medConfidential https://medconfidential.org/donations/
-- Bitcoin Venezuela https://twitter.com/btcven/status/893595005323018240
-- Courage Foundation (and all of their individual beneficiaries) https://couragefound.org/donate/
-- STEAL THIS SHOW (free biweekly podcast covering P2P culture) https://stealthisshow.com/zcash
-- Sovryn Tech (free weekly podcast covering the bleeding edge of science, technology, and ethics) http://sovryntech.com
+General
+----------
+
+- Internet Archive
+  [ [donate] ](https://forum.z.cash/t/internet-archive-accepting-zcash-donations/15986)
+- Torservers.net
+  [ [donate] ](https://www.torservers.net/donate.html#cryptocurrencies)
+- riseup.net
+  [ [donate] ](https://riseup.net/en/donate#zcash)
+- Wikileaks
+  [ [donate] ](https://shop.wikileaks.org/donate#db8)
+- medConfidential
+  [ [donate] ](https://medconfidential.org/donations/)
+- Bitcoin Venezuela
+  [ [donate] ](https://twitter.com/btcven/status/893595005323018240)
+- Courage Foundation (and all of their individual beneficiaries)
+  [ [donate] ](https://couragefound.org/donate/)
+- STEAL THIS SHOW (free biweekly podcast covering P2P culture) 
+  [ [donate] ](https://stealthisshow.com/zcash)
+- Sovryn Tech (free weekly podcast covering the bleeding edge of science, technology, and ethics) 
+  [ [donate] ](http://sovryntech.com)
+
+Zcash ecosystem
+----------
+- mineZcash, maintainer of the [Zcash Community](https://www.zcashcommunity.com) web site and [Zcash community chat](https://chat.zcashcommunity.com)
+  [ [donate] ](https://www.zcashcommunity.com/donations/)
+- David Mercer, developer of [zcash4win](https://zcash4win.com/), [zcash4mac](https://zcash4win.com/) and a [block explorer](https://insight.mercerweiss.com/)
+  [ [donate] ](https://zcash.mercerweiss.com/)
+- Vaklinov, developer of the [Zcash Desktop GUI Wallet](https://github.com/vaklinov/zcash-swing-wallet-ui)
+  [ [donate] ](https://github.com/vaklinov/zcash-swing-wallet-ui#donations-accepted)
+- xyZcash, maintainer of [Zcash Tor nodes](https://forum.z.cash/t/zcash-on-tor-a-community-funded-proposal/14651)
+  [ [donate] ](  https://forum.z.cash/t/zcash-on-tor-a-community-funded-proposal/14651)
 
 Discussion
 ----------
