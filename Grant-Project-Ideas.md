@@ -57,6 +57,7 @@ Many services are currently run by companies or individuals in the community. Th
 - @radix42 operates the block explorer at https://insight.mercerweiss.com
 - The Zcash Company operates forum.z.cash
 - Proving key distribution: mirrors are needed (@radix42 runs one), as well improved reliability and speed of downloading proving keys (https://github.com/zcash/zcash/issues/1296)
+- ZEC↔XLM gateway or exchange: https://twitter.com/zooko/status/906002125284458496
 
 Education and outreach
 ----------------
