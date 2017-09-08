@@ -24,7 +24,7 @@ General
 
 Zcash ecosystem
 ----------
-- Jason Davis, developer of the [Zcash Vanity Address Generator](https://crates.io/crates/zcash-vanity)
+- Jason Davies, developer of the [Zcash Vanity Address Generator](https://crates.io/crates/zcash-vanity)
   [ [donate] ](https://crates.io/crates/zcash-vanity)
 - David Mercer, developer of [zcash4win](https://zcash4win.com/), [zcash4mac](https://zcash4win.com/) and a [block explorer](https://insight.mercerweiss.com/)
   [ [donate] ](https://zcash.mercerweiss.com/)
