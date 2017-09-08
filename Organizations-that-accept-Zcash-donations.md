@@ -1,4 +1,4 @@
-The following organizations accept donations in Zcash.
+The following organizations and individuals accept donations in Zcash.
 
 General
 ----------
