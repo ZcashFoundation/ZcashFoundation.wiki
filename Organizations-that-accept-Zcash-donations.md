@@ -26,8 +26,8 @@ Zcash ecosystem
 ----------
 - Jason Davies, developer of the [Zcash Vanity Address Generator](https://crates.io/crates/zcash-vanity)
   *[ [donate] ](https://crates.io/crates/zcash-vanity)*
-- David Mercer, developer of [zcash4win](https://zcash4win.com/), [zcash4mac](https://zcash4win.com/) and a [block explorer](https://insight.mercerweiss.com/)
-  *[ [donate] ](https://zcash.mercerweiss.com/)*
+- David Mercer, developer of [zcash4win](https://zcash4win.com/), [zcash4mac](https://zcash4win.com/) and a [block explorer](https://zcashnetwork.info/)
+  *[ [donate] ](https://zcash.mercerweiss.com/index.html#Donations)*
 - mineZcash, maintainer of the [Zcash Community](https://www.zcashcommunity.com) web site and [Zcash community chat](https://chat.zcashcommunity.com)
   *[ [donate] ](https://www.zcashcommunity.com/donations/)*
 - Vaklinov, developer of the [Zcash Desktop GUI Wallet](https://github.com/vaklinov/zcash-swing-wallet-ui)
