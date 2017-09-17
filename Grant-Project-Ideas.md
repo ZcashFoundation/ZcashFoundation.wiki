@@ -47,7 +47,11 @@ Development
     - Add proving to the above, to get a fully-validating node with full wallet functionality
 - Payment offloading:
    - Adapt an existing open-source JavaScript wallet to be a "Payment Offloading" client which works with a proof-of-concept server. This protocol is in flux, but there is already a working demo and a javascript client library. See [Zcash #1113](https://github.com/zcash/zcash/issues/1113) or ask @str4d for details.
+
+Integration with other systems
+----------------
 - Support W3C's [Payment Request API](https://www.w3.org/TR/payment-request/) (see also [this article](https://www.coindesk.com/bitcoin-browser-google-apple-move-adopt-crypto-compatible-api/))
+- OpenBazaar client support for Zcash (see [here](https://www.reddit.com/r/zec/comments/70e2os/zcash_is_already_integrated_on_openbazaars_server/)
 
 Ongoing services
 ----------------
