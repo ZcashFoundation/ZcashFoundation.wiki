@@ -21,6 +21,7 @@ General
   *[ [donate] ](https://stealthisshow.com/zcash)*
 - Sovryn Tech (free weekly podcast covering the bleeding edge of science, technology, and ethics) 
   *[ [donate] ](http://sovryntech.com)*
+- Foundation for New Hampshire Independence *[ [donate] ](http://nhindependence.org/donate/)*
 
 Zcash ecosystem
 ----------
@@ -34,7 +35,6 @@ Zcash ecosystem
   *[ [donate] ](https://github.com/vaklinov/zcash-swing-wallet-ui#donations-accepted)*
 - xyZcash, maintainer of [Zcash Tor nodes](https://forum.z.cash/t/zcash-on-tor-a-community-funded-proposal/14651)
   *[ [donate] ](  https://forum.z.cash/t/zcash-on-tor-a-community-funded-proposal/14651)*
-- Foundation for New Hampshire Independence *[ [donate] ](http://nhindependence.org/donate/)*
 
 Discussion
 ----------
