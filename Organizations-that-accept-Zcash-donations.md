@@ -22,6 +22,7 @@ General
 - Sovryn Tech (free weekly podcast covering the bleeding edge of science, technology, and ethics) 
   *[ [donate] ](http://sovryntech.com)*
 - Foundation for New Hampshire Independence *[ [donate] ](http://nhindependence.org/donate/)*
+- Human Action Foundation (liberty community center on New Hampshire's seacoast) *[ [donate] ](https://humanaction.foundation/praxeum2/)*
 
 Zcash ecosystem
 ----------
