@@ -4,3 +4,4 @@ This page collects ideas for improving the Zcash Foundation's grant program, aft
 - In the call for proposals, mention expectation of open process and open-source code.
 - In CFP, give separate indications about total budget of individual grants + program's total budget.
 - Clarify if the grants are "discretionary funds" or bound to the specific budget details. The former is much more lucrative for academic proposers, whose research expenditures are subject to strict institutional review.
+- Clarify policy for pseudonymous submissions
