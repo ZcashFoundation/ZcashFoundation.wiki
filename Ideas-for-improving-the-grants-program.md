@@ -10,3 +10,4 @@ This page collects ideas for improving the Zcash Foundation's grant program, aft
 - Link to resources with grant-writing advice. These have been mentioned:
     - https://www.thebalance.com/how-to-write-a-grant-proposal-2501980
     - http://www.design.caltech.edu/erik/Misc/Heilmeier_Questions.html
+- Ask pre-proposers to provide an email address. (Communication solely via Github issue posts has proven inadequate.)
