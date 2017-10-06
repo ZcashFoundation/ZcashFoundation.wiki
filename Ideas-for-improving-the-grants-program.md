@@ -7,3 +7,6 @@ This page collects ideas for improving the Zcash Foundation's grant program, aft
 - Clarify policy for pseudonymous submissions
 - Clarify reviewers' CoI policy, add requirement for proposers to disclose relations to reviewers
 - Specify the currency for budgets (USD?)
+- Link to resources with grant-writing advice. These have been mentioned:
+    - https://www.thebalance.com/how-to-write-a-grant-proposal-2501980
+    - http://www.design.caltech.edu/erik/Misc/Heilmeier_Questions.html
