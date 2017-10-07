@@ -11,4 +11,4 @@ This page collects ideas for improving the Zcash Foundation's grant program, aft
     - https://www.thebalance.com/how-to-write-a-grant-proposal-2501980
     - http://www.design.caltech.edu/erik/Misc/Heilmeier_Questions.html
 - Ask pre-proposers to provide an email address. (Communication solely via Github issue posts has proven inadequate.)
-- Clarify overhead policy (needed by some academic/industry proposers)
+- Clarify overhead/indirect-costs policy (needed by some academic/industry proposers)
