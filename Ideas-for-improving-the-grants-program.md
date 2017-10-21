@@ -12,3 +12,4 @@ This page collects ideas for improving the Zcash Foundation's grant program, aft
     - http://www.design.caltech.edu/erik/Misc/Heilmeier_Questions.html
 - Ask pre-proposers to provide an email address. (Communication solely via Github issue posts has proven inadequate.)
 - Clarify overhead/indirect-costs policy (needed by some academic/industry proposers)
+- Inform proposers that taxes may be due on their grants (when received, or when they sell their ZEC).
