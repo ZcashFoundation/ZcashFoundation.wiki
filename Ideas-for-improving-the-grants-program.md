@@ -13,3 +13,6 @@ This page collects ideas for improving the Zcash Foundation's grant program, aft
 - Ask pre-proposers to provide an email address. (Communication solely via Github issue posts has proven inadequate.)
 - Clarify overhead/indirect-costs policy (needed by some academic/industry proposers)
 - Inform proposers that taxes may be due on their grants (when received, or when they sell their ZEC).
+- High-risk projects:
+    - Explicit suggestion/mechanism for funding small pilots first and then larger grants once we're satisfied with the pilot
+    - Phased funding based on milestones (with plan and budget approved in advance, but fund disbursement conditioned on milestones)
