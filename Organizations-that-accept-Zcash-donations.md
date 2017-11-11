@@ -11,6 +11,8 @@ General
   *[ [donate] ](https://riseup.net/en/donate#zcash)*
 - Wikileaks
   *[ [donate] ](https://shop.wikileaks.org/donate#db8)*
+- Antiwar.com
+  *[ [donate] ](https://antiwar.com/donate/)*
 - medConfidential
   *[ [donate] ](https://medconfidential.org/donations/)*
 - Bitcoin Venezuela
