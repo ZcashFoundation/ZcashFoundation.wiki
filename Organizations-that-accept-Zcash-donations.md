@@ -12,7 +12,7 @@ General
 - Wikileaks
   *[ [donate] ](https://shop.wikileaks.org/donate#db8)*
 - Antiwar.com
-  *[ [donate] ](https://antiwar.com/donate/)*
+  *[ [donate] ](https://www.antiwar.com/cryptocurrencies/)*
 - medConfidential
   *[ [donate] ](https://medconfidential.org/donations/)*
 - Bitcoin Venezuela
