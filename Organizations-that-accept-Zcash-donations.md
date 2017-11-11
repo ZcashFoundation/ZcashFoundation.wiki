@@ -26,6 +26,7 @@ General
 - Foundation for New Hampshire Independence *[ [donate] ](http://nhindependence.org/donate/)*
 - Human Action Foundation (liberty community center on New Hampshire's seacoast) *[ [donate] ](https://humanaction.foundation/praxeum2/)*
 - The Seasteading Institute *[ [donate] ](https://www.seasteading.org/donate/)*
+- Antiwar.com *[ [donate] ](https://www.antiwar.com/cryptocurrencies/)*
 
 Zcash ecosystem
 ----------
