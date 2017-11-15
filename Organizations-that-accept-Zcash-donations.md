@@ -4,7 +4,7 @@ General
 ----------
 
 - Internet Archive
-  *[ [donate] ](https://forum.z.cash/t/internet-archive-accepting-zcash-donations/15986)*
+  *[ [donate] ](https://archive.org/donate/bitcoin.php)*
 - Torservers.net
   *[ [donate] ](https://www.torservers.net/donate.html#cryptocurrencies)*
 - riseup.net
