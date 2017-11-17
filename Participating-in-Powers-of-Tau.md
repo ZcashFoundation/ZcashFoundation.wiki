@@ -4,7 +4,7 @@ This (publicly editable) Wiki page offers instructions and tips on participating
 
 * [Introductory blog post](https://z.cash.foundation//blog/powers-of-tau/)
 * [Software and basic usage](https://github.com/ebfull/powersoftau/ )
-* [Past participants and their reports](https://github.com/ZcashFoundation/powersoftau-attestations)
+* [Past participants and their attestations, often including detailed instructions](https://github.com/ZcashFoundation/powersoftau-attestations)
 
 ## High-level process
 
