@@ -1,17 +1,23 @@
 This (publicly editable) Wiki page offers instructions and tips on participating in the [Powers of Tau](https://z.cash.foundation//blog/powers-of-tau/) ceremony.
 
-# High-level process
+## Other resources
 
-# Resources required
+* [Introductory blog post](https://z.cash.foundation//blog/powers-of-tau/)
+* [Software and basic usage](https://github.com/ebfull/powersoftau/ )
+* [Past participants and their reports](https://github.com/ZcashFoundation/powersoftau-attestations)
 
-# Suggested execution instructions
+## High-level process
 
-## On a Linux machine
+## Resources required
 
-## On a Windows machine
+## Suggested execution instructions
 
-## Using a Docker image
+### On a Linux machine
 
-# Suggested hardware preparation
+### On a Windows machine
 
-# Security checklist
+### Using a Docker image
+
+## Suggested hardware preparation
+
+## Security checklist
