@@ -9,6 +9,10 @@ This (publicly editable) Wiki page offers instructions and tips on participating
 ## High-level process
 
 ## Resources required
+* Compute node
+    * 2GB RAM
+    * ...
+* ...
 
 ## Suggested execution instructions
 
