@@ -12,7 +12,9 @@ This (publicly editable) Wiki page offers instructions and tips on participating
 * Compute node
     * 2GB RAM
     * ...
-* ...
+* Storage/transfer requirements:
+    * The challenge file is 1.1GB
+    * The response file is 560MB
 
 ## Suggested execution instructions
 
