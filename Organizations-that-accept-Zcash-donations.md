@@ -5,6 +5,8 @@ General
 
 - Internet Archive
   *[ [donate] ](https://archive.org/donate/bitcoin.php)*
+- Foresight Institute 
+  *[ [donate] ](https://foresight.org/donate/donate-or-sponsor/)*
 - Torservers.net
   *[ [donate] ](https://www.torservers.net/donate.html#cryptocurrencies)*
 - riseup.net
