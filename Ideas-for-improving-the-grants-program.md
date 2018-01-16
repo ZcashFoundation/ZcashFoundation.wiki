@@ -5,7 +5,7 @@ This page collects ideas for improving the Zcash Foundation's grant program, aft
 - In the call for proposals, mention expectation that projects will maintain an open process and release code as open-source.
 - In CFP, give separate indications about total budget of individual grants + program's total budget.
 - Clarify if the grants are "discretionary funds" or bound to the specific budget details. The former is much more lucrative for academic proposers, whose research expenditures are subject to strict institutional review.
-- Clarify policy for pseudonymous submissions
+- Clarify policy for pseudonymous submissions: permitted, but the Foundation will need to know legal identity for disbursement
 - Add requirement for proposers to disclose potential conflict of interest with members of reviewing committee
 - Say that reviewers are permitted to submit proposals, but are excluded from discussing proposals with which they have a conflict of interest
 - Specify the currency for budgets (USD?)
