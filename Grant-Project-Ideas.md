@@ -8,38 +8,18 @@ Other places where such ideas may be collected:
 - the [Zcash forum](https://forum.z.cash/)
 - the [Zcash Community Chat](https://chat.zcashcommunity.com/)
 
-Science and research
------------------
-- Scholarship Program https://github.com/ZcashFoundation/ZcashFoundation/issues/3
-
-Development
+Wallets Development
 -----------
-- Shielded transfer over any secure channel without z-address (https://github.com/zcash/zcash/issues/2432) — sending ZEC by email or WhatsApp
-- Network monitoring and anomaly detection:
-    - public chain-fork detector (https://github.com/zcash/zcash/issues/2536)
-    - block observatory (https://github.com/zcash/zcash/issues/1922)
-    - timestamp observatory (https://github.com/zcash/zcash/issues/1924)
-    - cross-branch double-spend detector (https://github.com/zcash/zcash/issues/2275)
-    - internal chain fork detector (https://github.com/zcash/zcash/issues/1925)
+- Create new wallets
+    - Desktop, mobile and hardware platforms
+    - Shielded transaction support using [Sapling](https://z.cash/blog/cultivating-sapling-faster-zksnarks.html) (or payment offloading, see below)
+- Revive and develop the [Linux Desktop GUI Wallet for ZCash](https://github.com/vaklinov/zcash-swing-wallet-ui)
 - Key-management tools:
     - Physical storage (e.g., paper wallets or lightweight hardware) for z-addresses.<br>
       (Spending from such storage would be by importing the key to a full wallet, or via https://github.com/zcash/zcash/issues/1113)
     - Web tool for converting BIP39 mnemonic codes (e.g., based on https://iancoleman.github.io/bip39/) for Zcash t-addrs and/or z-addrs
-- Mining
-    - Integrate the best CPU miner from https://zcashminers.org/ into zcashd, designed to run continuously in the background solo-mining as a contribution to the decentralized network instead of as a business
-    - Port a good GPU miner to the GPU in a modern high-end smartphone
-- Port bithub (https://whispersystems.org/blog/bithub/) to Zcash
-- Securing nodes in the next parameter generation ceremony (see https://z.cash/technology/paramgen.html for the previous one, and https://github.com/zcash/zcash/issues/2247 for upcoming improvements):
-    - Design+implementation of secure compute nodes (software, hardware, operating procedures)
-    - Adding SGX-based compute nodes
-- Alternative Implementations (for implementation robustness). Any of the steps along this route would be valuable.
-    - Create a "transparent-transaction-only partially-validating node" based on a Bitcoin "alt implementation" like bcoin, btcd, bitcore. This would result in a node that validates all transparent portions of transactions, but *assumes* all shielded transfers are correct. For this step, no wallet support is needed.
-    - As above, plus with wallet support.
-    - Combine the above with libsnark or https://github.com/plutomonkey/zcash-sprout-verifier, to make a fully validating node.
-    - Add proving to the above, to get a fully-validating node with full wallet functionality
 - Payment offloading:
    - Adapt an existing open-source JavaScript wallet to be a "Payment Offloading" client which works with a proof-of-concept server. This protocol is in flux, but there is already a working demo and a javascript client library. See [Zcash #1113](https://github.com/zcash/zcash/issues/1113) or ask @str4d for details.
-- Security auditing for the code and protocols
 - Make a Zcash wallet that automatically donates.
     - When:
         - Whenever it sends a transaction, in addition to adding the normal transaction fee for the miner (0.0001 ⓩ), it adds an additional donation (0.0001 ⓩ).
@@ -49,10 +29,40 @@ Development
         - To the author of the wallet
         - To a randomly selected Tor node which advertises a z-address in its Tor consensus metadata 
 
+Science and research
+-----------------
+- Scholarship Program https://github.com/ZcashFoundation/ZcashFoundation/issues/3
+
+Core/Security
+-----------
+- Alternative implementations (for implementation robustness). Any of the steps along this route would be valuable.
+    - Create a "transparent-transaction-only partially-validating node" based on a Bitcoin "alt implementation" like bcoin, btcd, bitcore. This would result in a node that validates all transparent portions of transactions, but *assumes* all shielded transfers are correct. For this step, no wallet support is needed.
+    - As above, plus with wallet support.
+    - Combine the above with libsnark or https://github.com/plutomonkey/zcash-sprout-verifier, to make a fully validating node.
+    - Add proving to the above, to get a fully-validating node with full wallet functionality
+- Security auditing for the code and protocols
+- Securing nodes in the next parameter generation ceremony (see https://z.cash/technology/paramgen.html for the previous one, and https://github.com/zcash/zcash/issues/2247 for upcoming improvements):
+    - Design+implementation of secure compute nodes (software, hardware, operating procedures)
+    - Adding SGX-based compute nodes
+- Network monitoring and anomaly detection:
+    - public chain-fork detector (https://github.com/zcash/zcash/issues/2536)
+    - block observatory (https://github.com/zcash/zcash/issues/1922)
+    - timestamp observatory (https://github.com/zcash/zcash/issues/1924)
+    - cross-branch double-spend detector (https://github.com/zcash/zcash/issues/2275)
+    - internal chain fork detector (https://github.com/zcash/zcash/issues/1925)
+
+Mining
+----------------
+- Integrate the best CPU miner from https://zcashminers.org/ into zcashd, designed to run continuously in the background solo-mining as a contribution to the decentralized network instead of as a business
+- Port a good GPU miner to the GPU in a modern high-end smartphone
+- Find and implements ways to encourage decentralization of mining pools, and solo mining
+
 Integration with other systems
 ----------------
 - Support W3C's [Payment Request API](https://www.w3.org/TR/payment-request/) (see also [this article](https://www.coindesk.com/bitcoin-browser-google-apple-move-adopt-crypto-compatible-api/))
 - OpenBazaar client support for Zcash (see [here](https://www.reddit.com/r/zec/comments/70e2os/zcash_is_already_integrated_on_openbazaars_server/)
+- Shielded transfer over any secure channel without z-address (https://github.com/zcash/zcash/issues/2432) — sending ZEC by email or WhatsApp
+- Port bithub (https://whispersystems.org/blog/bithub/) to Zcash
 
 Ongoing services
 ----------------
@@ -63,6 +73,7 @@ Many services are currently run by companies or individuals in the community. Th
 - The Zcash Company operates forum.z.cash
 - Proving key distribution: mirrors are needed (@radix42 runs one), as well improved reliability and speed of downloading proving keys (https://github.com/zcash/zcash/issues/1296)
 - ZEC↔XLM gateway or exchange: https://twitter.com/zooko/status/906002125284458496
+
 
 Education and outreach
 ----------------
