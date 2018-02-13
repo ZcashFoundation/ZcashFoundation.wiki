@@ -3,32 +3,33 @@ The following organizations and individuals accept donations in Zcash.
 General
 ----------
 
-- Internet Archive
-  *[ [donate] ](https://archive.org/donate/bitcoin.php)*
-- Foresight Institute 
-  *[ [donate] ](https://foresight.org/donate/donate-or-sponsor/)*
-- Torservers.net
-  *[ [donate] ](https://www.torservers.net/donate.html#cryptocurrencies)*
-- riseup.net
-  *[ [donate] ](https://riseup.net/en/donate#zcash)*
-- Wikileaks
-  *[ [donate] ](https://shop.wikileaks.org/donate#db8)*
 - Antiwar.com
   *[ [donate] ](https://www.antiwar.com/cryptocurrencies/)*
-- medConfidential
-  *[ [donate] ](https://medconfidential.org/donations/)*
 - Bitcoin Venezuela
   *[ [donate] ](https://twitter.com/btcven/status/893595005323018240)*
 - Courage Foundation (and all of their individual beneficiaries)
   *[ [donate] ](https://couragefound.org/donate/)*
-- STEAL THIS SHOW (free biweekly podcast covering P2P culture) 
-  *[ [donate] ](https://stealthisshow.com/zcash)*
+- Donamed Venezuela *[ [donate] ](https://donamed.com/Nosotros#div-donacion)*
+- Foresight Institute 
+  *[ [donate] ](https://foresight.org/donate/donate-or-sponsor/)*
+- Foundation for New Hampshire Independence *[ [donate] ](http://nhindependence.org/donate/)*
+- Free State Project (project to move 20,000 individuals to New Hampshire for 'Liberty in our Lifetime')*[ [donate] ](https://freestateproject.org/donate)*
+- Human Action Foundation (liberty community center on New Hampshire's seacoast) *[ [donate] ](https://humanaction.foundation/praxeum2/)*
+- Internet Archive
+  *[ [donate] ](https://archive.org/donate/bitcoin.php)*
+- medConfidential
+  *[ [donate] ](https://medconfidential.org/donations/)*
+- riseup.net
+  *[ [donate] ](https://riseup.net/en/donate#zcash)*
+- The Seasteading Institute *[ [donate] ](https://www.seasteading.org/donate/)*
 - Sovryn Tech (free weekly podcast covering the bleeding edge of science, technology, and ethics) 
   *[ [donate] ](http://sovryntech.com)*
-- Foundation for New Hampshire Independence *[ [donate] ](http://nhindependence.org/donate/)*
-- Human Action Foundation (liberty community center on New Hampshire's seacoast) *[ [donate] ](https://humanaction.foundation/praxeum2/)*
-- The Seasteading Institute *[ [donate] ](https://www.seasteading.org/donate/)*
-- Donamed Venezuela *[ [donate] ](https://donamed.com/Nosotros#div-donacion)*
+- STEAL THIS SHOW (free biweekly podcast covering P2P culture) 
+  *[ [donate] ](https://stealthisshow.com/zcash)*
+- Torservers.net
+  *[ [donate] ](https://www.torservers.net/donate.html#cryptocurrencies)*
+- Wikileaks
+  *[ [donate] ](https://shop.wikileaks.org/donate#db8)*
 
 Zcash ecosystem
 ----------
