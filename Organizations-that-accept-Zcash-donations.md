@@ -39,8 +39,6 @@ Zcash ecosystem
   *[ [donate] ](https://zcash.mercerweiss.com/index.html#Donations)*
 - mineZcash, maintainer of the [Zcash Community](https://www.zcashcommunity.com) web site and [Zcash community chat](https://chat.zcashcommunity.com)
   *[ [donate] ](https://www.zcashcommunity.com/donations/)*
-- Vaklinov, developer of the [Zcash Desktop GUI Wallet](https://github.com/vaklinov/zcash-swing-wallet-ui)
-  *[ [donate] ](https://github.com/vaklinov/zcash-swing-wallet-ui#donations-accepted)*
 - xyZcash, maintainer of [Zcash Tor nodes](https://forum.z.cash/t/zcash-on-tor-a-community-funded-proposal/14651)
   *[ [donate] ](  https://forum.z.cash/t/zcash-on-tor-a-community-funded-proposal/14651)*
 
