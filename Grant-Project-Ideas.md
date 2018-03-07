@@ -67,9 +67,10 @@ Integration with other systems
 Ongoing services
 ----------------
 Many services are currently run by companies or individuals in the community. The Zcash Foundation could support these.
+- Seeking a new maintainer for [Lustro's block explorer](https://explorer.zcha.in/); see [discussion](https://forum.z.cash/t/zchain-zcash-block-explorer-beta/2949/35)
 - Xyzcash runs several Tor hidden services that offer connectivity to the hidden service community. So far these are supported by community donations (not including the Foundation). https://forum.z.cash/t/zcash-on-tor-a-community-funded-proposal/14651
 - MineZcash operates the community rocket chat chat.zcashcommunity.com
-- @radix42 operates the block explorer at https://insight.mercerweiss.com
+- @radix42 operates the blockchain explorer at https://insight.mercerweiss.com
 - The Zcash Company operates forum.z.cash
 - Proving key distribution: mirrors are needed (@radix42 runs one), as well improved reliability and speed of downloading proving keys (https://github.com/zcash/zcash/issues/1296)
 - ZEC↔XLM gateway or exchange: https://twitter.com/zooko/status/906002125284458496
