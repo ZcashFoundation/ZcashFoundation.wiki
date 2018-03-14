@@ -50,6 +50,7 @@ Core/Security
     - timestamp observatory (https://github.com/zcash/zcash/issues/1924)
     - cross-branch double-spend detector (https://github.com/zcash/zcash/issues/2275)
     - internal chain fork detector (https://github.com/zcash/zcash/issues/1925)
+    - Concept for a distributed monitoring service (https://github.com/paulogr/dstatuspage)
 
 Mining
 ----------------
