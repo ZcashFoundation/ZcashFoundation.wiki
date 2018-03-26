@@ -67,10 +67,10 @@ Integration with other systems
 
 Ongoing services
 ----------------
-- Seeking a new maintainer for [Lustro's block explorer](https://explorer.zcha.in/); see [discussion](https://forum.z.cash/t/zchain-zcash-block-explorer-beta/2949/35)
 - ZEC↔XLM gateway or exchange (see https://twitter.com/zooko/status/906002125284458496)
 - A "service status dashboard" site that monitors the status of the dozens of Zcash-related online services (e.g., those listed in this section, the "Network monitoring and anomaly detection" listed above, as well as exchanges, software download sites, etc.), so that systemic problems can be identified at a glance. The monitoring website can check that the services are responding to web requests, as well as heuristically check that they are synchronized (e.g., blockchain height is correct and underlying zcashd is a recent version) and sensible (e.g., transaction volume and spot price are not zero).
 - Network monitoring and anomaly detection (see [above](#coresecurity))
+- Continuous monitoring of third-party Zcash block explorers to identify discrepancies (indicative of failures or attacks)
 
 Examples of online service types that already exist, and can be supported by the Zcash Foundation:
 
