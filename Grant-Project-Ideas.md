@@ -13,7 +13,6 @@ Wallets Development
 - Create new wallets
     - Desktop, mobile and hardware platforms
     - Shielded transaction support using [Sapling](https://z.cash/blog/cultivating-sapling-faster-zksnarks.html) (or payment offloading, see below)
-- Revive and develop the [Linux Desktop GUI Wallet for ZCash](https://github.com/vaklinov/zcash-swing-wallet-ui)
 - Key-management tools:
     - Physical storage (e.g., paper wallets or lightweight hardware) for z-addresses.<br>
       (Spending from such storage would be by importing the key to a full wallet, or via https://github.com/zcash/zcash/issues/1113)
