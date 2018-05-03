@@ -60,9 +60,11 @@ Mining
 Integration with other systems
 ----------------
 - Support W3C's [Payment Request API](https://www.w3.org/TR/payment-request/) (see also [this article](https://www.coindesk.com/bitcoin-browser-google-apple-move-adopt-crypto-compatible-api/))
-- OpenBazaar client support for Zcash (see [here](https://www.reddit.com/r/zec/comments/70e2os/zcash_is_already_integrated_on_openbazaars_server/)
+- OpenBazaar client support for Zcash (see [here](https://www.reddit.com/r/zec/comments/70e2os/zcash_is_already_integrated_on_openbazaars_server/))
 - Shielded transfer over any secure channel without z-address (https://github.com/zcash/zcash/issues/2432) — sending ZEC by email or WhatsApp
 - Port bithub (https://whispersystems.org/blog/bithub/) to Zcash
+- Evaluate and review the existing WooCommerce plugins that support Zcash (examples: [1](https://wordpress.org/plugins/woocommerce-all-currencies/), [2](https://wordpress.org/plugins/mycryptocheckout/), [3](https://forum.z.cash/t/coingate-enables-businesses-to-accept-zcash/16798))
+
 
 Ongoing services
 ----------------
@@ -78,7 +80,6 @@ Examples of online service types that already exist, and can be supported by the
 - @radix42 operates the blockchain explorer at https://insight.mercerweiss.com
 - The Zcash Company operates forum.z.cash
 - Proving key distribution: mirrors are needed (@radix42 runs one), as well improved reliability and speed of downloading proving keys (https://github.com/zcash/zcash/issues/1296)
-
 
 Education and outreach
 ----------------
