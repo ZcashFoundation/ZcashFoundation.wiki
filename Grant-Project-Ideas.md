@@ -56,6 +56,7 @@ Mining
 - Integrate the best CPU miner from https://zcashminers.org/ into zcashd, designed to run continuously in the background solo-mining as a contribution to the decentralized network instead of as a business
 - Port a good GPU miner to the GPU in a modern high-end smartphone
 - Find and implements ways to encourage decentralization of mining pools, and solo mining
+- Build an alternative PoW puzzle and upgrade proposal (e.g., for ASIC-resistance) 
 
 Integration with other systems
 ----------------
