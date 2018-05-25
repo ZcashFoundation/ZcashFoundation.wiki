@@ -1,5 +1,5 @@
 ## Local changes
-This page collects ideas for improving the Zcash Foundation's grant program, after the [Q4 2017 grant process](https://github.com/ZcashFoundation/GrantProposals-2017Q4).
+This page collects ideas for improving the Zcash Foundation's grant program, following the [2017Q4](https://github.com/ZcashFoundation/GrantProposals-2017Q4) and [2018Q2](https://github.com/ZcashFoundation/GrantProposals-2018Q2) grant processes.
 - In CFP, give separate indications about total budget of individual grants + program's total budget.
 - Clarify if the grants are "discretionary funds" or bound to the specific budget details. The former is much more lucrative for academic proposers, whose research expenditures are subject to strict institutional review.
 - Clarify policy for pseudonymous submissions: permitted, but the Foundation will need to know legal identity for disbursement
