@@ -1,8 +1,5 @@
 ## Local changes
 This page collects ideas for improving the Zcash Foundation's grant program, after the [Q4 2017 grant process](https://github.com/ZcashFoundation/GrantProposals-2017Q4).
-- Terminology: change "filing" to "pre-proposal".
-- Early rejection: have the reviewing committee choose which pre-proposals are invited to submit a full proposal, by a specified date. Decide if this decision is advisory (as in 2017 Q4) or a strict filter.
-- In the call for proposals, mention expectation that projects will maintain an open process and release code as open-source.
 - In CFP, give separate indications about total budget of individual grants + program's total budget.
 - Clarify if the grants are "discretionary funds" or bound to the specific budget details. The former is much more lucrative for academic proposers, whose research expenditures are subject to strict institutional review.
 - Clarify policy for pseudonymous submissions: permitted, but the Foundation will need to know legal identity for disbursement
@@ -15,6 +12,7 @@ This page collects ideas for improving the Zcash Foundation's grant program, aft
 - Ask pre-proposers to provide an email address. (Communication solely via Github issue posts has proven inadequate.)
 - Clarify overhead/indirect-costs policy (needed by some academic/industry proposers)
 - Inform proposers that taxes may be due on their grants (when received, or when they sell their ZEC).
+- Clarify scope of grants in the CFP (instead of just linking to the [Mission](https://github.com/ZcashFoundation/ZcashFoundation/blob/master/MISSION.md) and [Values](https://github.com/ZcashFoundation/ZcashFoundation/blob/master/VALUES.md)).
 
 ## Special tracks
 - High-risk projects:
