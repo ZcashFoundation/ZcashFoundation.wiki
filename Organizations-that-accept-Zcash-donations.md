@@ -1,5 +1,7 @@
 The following organizations and individuals accept donations in Zcash.
 
+See also the Zcash Community's [Pay with Zcash](https://www.zcashcommunity.com/pay-with-zcash/) page.
+
 General
 ----------
 
@@ -14,6 +16,8 @@ General
   *[ [donate] ](https://foresight.org/donate/donate-or-sponsor/)*
 - Foundation for New Hampshire Independence *[ [donate] ](http://nhindependence.org/donate/)*
 - Free State Project (project to move 20,000 individuals to New Hampshire for 'Liberty in our Lifetime')*[ [donate] ](https://freestateproject.org/donate)*
+- Freedom of the Press Foundation
+  *[ [donate] ](https://freedom.press/donate/cryptocurrency/)*
 - Human Action Foundation (liberty community center on New Hampshire's seacoast) *[ [donate] ](https://humanaction.foundation/praxeum2/)*
 - Internet Archive
   *[ [donate] ](https://archive.org/donate/bitcoin.php)*
