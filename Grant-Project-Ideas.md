@@ -10,9 +10,10 @@ Other places where such ideas may be collected:
 
 Wallets Development
 -----------
-- Create new wallets
+- New Zcash wallets
     - Desktop, mobile and hardware platforms
     - Shielded transaction support using [Sapling](https://z.cash/blog/cultivating-sapling-faster-zksnarks.html) (or payment offloading, see below)
+    - Add Zcash support to the [Copay](https://github.com/bitpay/copay) wallet
 - Key-management tools:
     - Physical storage (e.g., paper wallets or lightweight hardware) for z-addresses.<br>
       (Spending from such storage would be by importing the key to a full wallet, or via https://github.com/zcash/zcash/issues/1113)
