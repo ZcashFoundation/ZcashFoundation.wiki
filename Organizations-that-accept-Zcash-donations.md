@@ -23,6 +23,8 @@ General
   *[ [donate] ](https://archive.org/donate/bitcoin.php)*
 - medConfidential
   *[ [donate] ](https://medconfidential.org/donations/)*
+- okTurtles Foundation
+  *[ [donate] ](https://okturtles.org/donate/)*
 - riseup.net
   *[ [donate] ](https://riseup.net/en/donate#zcash)*
 - The Seasteading Institute *[ [donate] ](https://www.seasteading.org/donate/)*
