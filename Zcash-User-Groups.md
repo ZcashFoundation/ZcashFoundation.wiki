@@ -18,5 +18,5 @@ Link up with existing meetups below or create one where you live!
 
 ### Washington DC
 
-### Washington DC Zcash Group
+#### Washington DC Zcash Group
 [Meetup](https://www.meetup.com/Washington-Zcash-Meetup/)
