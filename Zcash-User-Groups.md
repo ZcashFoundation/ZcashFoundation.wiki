@@ -14,3 +14,9 @@ Link up with existing meetups below or create one where you live!
 #### Boston Zcash Users Group
 [Meetup](https://meetup.com/Boston-Zcash-Users-Group/) | [Keybase](https://keybase.io/team/boston_zcash) | [Twitter](https://twitter.com/BostonZcash) 
 
+### DC
+
+### Washington DC
+
+### Washington DC Zcash Group
+[Meetup](https://www.meetup.com/Washington-Zcash-Meetup/)
