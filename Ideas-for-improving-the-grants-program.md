@@ -20,4 +20,10 @@ This page collects ideas for improving the Zcash Foundation's grant program, fol
     - Phased funding based on milestones (with plan and budget approved in advance, but fund disbursement conditioned on milestones)
 - Add a lightweight funding track for small grants, with less comprehensive review
 - Add a track for funding ongoing expenditures of online services
-- Community proposal matched-funding program (cf. [#55](https://github.com/ZcashFoundation/ZcashFoundation/issues/55))?
+- Community proposal matched-funding program (cf. [#55](https://github.com/ZcashFoundation/ZcashFoundation/issues/55) [#41](https://github.com/ZcashFoundation/ZcashFoundation/issues/41))?
+
+## General feedback
+- Organize committee review members based on domain expertise on a per-grant basis
+    - Give community members opportunity to become domain experts for funding evaluation
+- Engage in more targeted requests for grants, with continuous/more frequent deadlines (or none at all?)
+- Streamline all Foundation funding opportunities under one platform (for bounties, targeted grants, community funding and matching, etc)
