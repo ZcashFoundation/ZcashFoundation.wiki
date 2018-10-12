@@ -13,6 +13,7 @@ This page collects ideas for improving the Zcash Foundation's grant program, fol
 - Clarify overhead/indirect-costs policy (needed by some academic/industry proposers)
 - Inform proposers that taxes may be due on their grants (when received, or when they sell their ZEC).
 - Clarify scope of grants in the CFP (instead of just linking to the [Mission](https://github.com/ZcashFoundation/ZcashFoundation/blob/master/MISSION.md) and [Values](https://github.com/ZcashFoundation/ZcashFoundation/blob/master/VALUES.md)).
+- Ask proposers to explicit state/commit their intentions regarding open-sourcing their code/documentation and and (not) patenting their work
 
 ## Special tracks
 - High-risk projects:
