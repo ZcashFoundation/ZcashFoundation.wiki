@@ -30,6 +30,7 @@ General
 - riseup.net
   *[ [donate] ](https://riseup.net/en/donate#zcash)*
 - The Seasteading Institute *[ [donate] ](https://www.seasteading.org/donate/)*
+- SENS Foundation *[ [donate] ](http://www.sens.org/donate)*
 - Sovryn Tech (free weekly podcast covering the bleeding edge of science, technology, and ethics) 
   *[ [donate] ](http://sovryntech.com)*
 - STEAL THIS SHOW (free biweekly podcast covering P2P culture) 
