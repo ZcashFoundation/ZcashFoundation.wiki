@@ -1,6 +1,6 @@
 The following organizations and individuals accept donations in Zcash.
 
-See also the Zcash Community's [Pay with Zcash](https://www.zcashcommunity.com/pay-with-zcash/) page.
+See also: [Pay With Zcash](https://paywithz.cash/).
 
 General
 ----------
@@ -56,5 +56,3 @@ Discussion
 Some of these are nonprofit organizations, and donations may be tax-deductible. See the organization's website for information.
 
 To protect the privacy of donations, review the Zcash [Privacy & Security Recommendations](https://z.cash/support/security/privacy-security-recommendations.html), and in particular send funds from a shielded address.
-
-See: [Nonprofits Working Group](https://github.com/ZcashFoundation/ZcashFoundation/blob/master/WorkingGroups/NonProfits.md)
